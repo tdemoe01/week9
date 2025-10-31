@@ -1,0 +1,81 @@
+.centered {
+	text-align: center;	
+}
+
+h1 {
+    /*color: rgba(142,104,55,.75);*/
+    color: darkslateblue;
+    -webkit-text-stroke-width: 1.5px;
+    -webkit-text-stroke-color: #8E6837;
+}
+
+fieldset, table th{
+    border: 6px outset #8E6837;
+    padding: .5em;
+    margin: 3em;
+    border-radius: 5px;
+}
+
+table {
+	width: 80%;
+	margin: 0px auto;
+}
+
+/*
+table td:nth-child(1){
+    border: 5px double blue;    
+}
+
+table td:nth-child(2){
+    
+}
+
+table td:nth-child(3){
+    border: 5px double blue;    
+}
+*/
+#double td{
+    border: 5px double blue;    
+}
+
+table, th, td {
+    text-align: center;
+
+}
+
+td {
+    width: 33.3%;
+}
+
+thead {
+    color: #8E6837;
+   font-size: large;
+}
+
+thead, tfoot {
+	background: rgba(197,157,106,.55);
+	display: table-row-group;
+}
+
+tfoot a{
+    text-decoration: none;
+}
+
+tfoot a:link {
+     color: white;
+}
+
+tfoot a:active {
+    color: white;        
+}
+
+tfoot a:hover {
+    color: white; 
+    font-weight: bold;
+    -webkit-text-stroke-width: .75px;
+    -webkit-text-stroke-color: #8E6837;
+}
+
+tfoot a:visited {
+    color: darkslateblue;    
+}
